@@ -1,0 +1,16 @@
+{
+  "name": "zpay-endpoint-hardening",
+  "version": "1.0.0",
+  "description": "Hardened ZPay payment endpoint demonstrating HTTP reliability patterns",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {},
+  "engines": { "node": ">=18" }
+}
